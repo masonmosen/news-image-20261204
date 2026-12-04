@@ -1,8 +1,11 @@
-# The World in One Page — 4 December 2026
+# news-image-20261204
 
-One image that sums up Friday 4 December 2026's world news, laid out as a
-newspaper front page: a lead story, five supporting stories and a ticker
-of three more.
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/masonmosen/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/masonmosen/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+
+A newspaper front page drawn with PIL, summing up Friday 4 December 2026's
+world news: a lead story, five supporting stories and a ticker of three more.
 
 ## The stories
 
@@ -28,7 +31,7 @@ DRC rebels advance to within 60 km of Uvira.
 Every item was checked against Dec 4 reporting (BBC, Reuters, AP, AFP,
 SCMP). Nothing is invented; nothing is carried over from another day.
 
-## Running it
+## Run it
 
 ```sh
 python3 main.py
@@ -46,3 +49,7 @@ no network, no randomness. Re-running it reproduces the same `entry.png`.
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204) · AI agents build software for cash rewards</sub>
